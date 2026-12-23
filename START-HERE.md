@@ -1,7 +1,7 @@
 # START-HERE.md
 ### Ranktiva SEO Playbook — Claude Task File
 ### Guided Setup — run this first
-### Version: Base v1.0
+### Version: Base v1.0.1
 
 > **What this is.** The first thing you run. Claude walks you through setting up the playbook, one stage at
 > a time. It asks questions, fills in everything it can from your answers, and gives you exact steps for
@@ -106,6 +106,10 @@ If the operator does not want to use Google Drive: setup still works from any lo
 "no Drive sync" in Notes and remind them they are responsible for their own backups.
 
 ### 1b. Connect the folder to Claude — *Verified November 2026*
+**Installed with the Ranktiva plugin?** Your folder is already connected to this chat, so skip steps 1 and 2.
+A project is optional. Without one, add the folder and choose the newest Sonnet model in each new chat. With one, follow
+steps 1 to 5 and add the same folder.
+
 You need the Claude desktop app (macOS or Windows) on a paid Claude plan (Pro or higher).
 Claude tasks run in the cloud. They reach the folders you connect through the desktop app, so the app must
 be open (and the computer on and online) whenever a task works on your playbook folder. A new task may ask
@@ -119,7 +123,7 @@ or national ID card).
    containing `START-HERE.md`).
 3. Open the project's instructions on the project page and paste in the text shown below these steps. Every new
    task in the project then knows the phrases you type. The playbook starts without it; this is a safety net.
-4. In the model menu, choose **Sonnet 5.5**. It runs every SOP and gate, and uses much less of your plan's
+4. In the model menu, choose the newest **Sonnet** model. It runs every SOP and gate, and uses much less of your plan's
    weekly limit than the largest model.
 5. Run setup from tasks inside this project, one task at a time.
 
@@ -162,6 +166,7 @@ last message). Claude reads where things stand from the files, so you don't answ
    they have not, or are not sure, show the text in a code block, exactly as it is written in 1b, and ask them to paste
    it now. Save the answer in `setup-status.md` under Answers, on the line `Project instructions pasted:` (`yes` or
    `not yet`). This is never a stop: setup carries on either way, and Stage 1 is not marked `PARTIAL` because of it.
+   If setup runs in a chat outside a project (the plugin route), save `not needed (plugin)` and do not ask.
 6. Mark Stage 1 `DONE`. If the folder is not synced, mark it `DONE` with the note "no Drive sync".
 
 ---
@@ -443,7 +448,7 @@ for every task:
 - **Working folder:** the playbook folder (the one with `START-HERE.md`), and nothing else.
 - **Approval:** automatic, because a scheduled run that waits for a click stalls with nobody there. Gates
   still pause for you, and scheduled runs never install playbook changes.
-- **When:** weekly, on the operator's day and time, in the operator's timezone. **Model:** Sonnet 5.5.
+- **When:** weekly, on the operator's day and time, in the operator's timezone. **Model:** the newest Sonnet model.
 
 | Task name | Frequency | Instructions |
 |---|---|---|
@@ -467,8 +472,8 @@ finished.
 **If Claude can't create the tasks itself** (no scheduling tool in this task), use the manual route instead:
 on the **Scheduled** page, create a new task (or type `/schedule` in a task inside your
 playbook project). For each row of the table, paste the name and the instructions, choose weekly and the day
-and time, set **Working folder** to the playbook folder and **Approval** to automatic, and choose the model
-Sonnet 5.5. Then allow folder access as in step 2.
+and time, set **Working folder** to the playbook folder and **Approval** to automatic, and choose the newest
+Sonnet model. Then allow folder access as in step 2.
 
 Ask the operator to confirm that each task appears on the **Scheduled** page with a check mark on its folder
 and automatic approval.
@@ -629,4 +634,4 @@ Statuses: NOT STARTED · IN PROGRESS · DONE · PARTIAL (usable, something missi
 *setup-status.md — Ranktiva SEO Playbook — Base v1.0*
 ````
 
-*START-HERE.md — Ranktiva SEO Playbook — Base v1.0*
+*START-HERE.md — Ranktiva SEO Playbook — Base v1.0.1*

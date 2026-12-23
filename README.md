@@ -1,6 +1,6 @@
 # README.md
 ### Ranktiva SEO Playbook
-### Version: Base v1.0
+### Version: Base v1.1.0
 
 **Ranktiva SEO Playbook by Izzy Seri.** Free. https://ranktiva.com
 
@@ -29,6 +29,13 @@ same playbook: ranktiva.com/pricing.
 
 ## Open START-HERE first
 
+**With the Ranktiva plugin (simplest).** In the Claude desktop app, add the Ranktiva SEO Playbook plugin.
+Start a new chat, click **Add folder** and choose an empty folder (best inside your Google Drive for desktop
+folder), then type **Start setup**. The plugin copies the playbook into that folder and starts setup. When a
+new release comes out, type **Update my playbook**.
+
+**From the download.**
+
 1. Put this folder inside your Google Drive for desktop folder, so it stays synced.
 2. Open the folder in your Claude project.
 3. Paste the project instructions into your Claude project (the text is in `START-HERE.md`, Stage 1b, and in lesson 3.2 of the guide).
@@ -55,6 +62,7 @@ or Word: a converted copy can break the playbook.
 | `setup-status.md` | Your setup progress (written by START-HERE). |
 | `master-runner.md` | The monthly run for one client: runs the SOPs in order and pauses at each gate. |
 | `sop1-task.md` … `sop7-task.md` | The seven SOPs: data collection, analytics, audit, strategy, content, execution, reporting. |
+| `report-design.md` | The design of the monthly client report: stylesheet, building blocks and chart rules. SOP-7 reads it. |
 | `onboarding-task.md` | Onboards a new client from the two forms. |
 | `pulse-check-task.md` | The weekly pulse check for each client. |
 | `weekly-intel-scan-task.md` | The weekly scan of your intel sources. |
@@ -92,7 +100,7 @@ or Word: a converted copy can break the playbook.
 | File | What it is |
 |---|---|
 | `README.md` | This file. |
-| `Setup and user guide.html` | Your reference guide: 51 short lessons. You don't need to read it first; open it with a double click when you want to look something up. |
+| `Setup and user guide.html` | Your reference guide: 51 short lessons, for when you want to look something up. If it isn't in your folder, get it with the free sign-up at ranktiva.com/free. |
 | `OPERATOR-REFERENCE-CARD.md` | One page: the phrases you type, every gate and its resume phrase, the schedules. |
 | `WHY-IT-WORKS-THIS-WAY.md` | The reasoning behind the design. |
 | `capability-map.md` | What the playbook does for you, what you finish, and what stays manual. |
@@ -128,7 +136,7 @@ Created as you work (you never create these by hand):
 
 ## What you need
 
-- The Claude desktop app on a paid Claude plan, using the Sonnet 5.5 model, and Google Drive for desktop.
+- The Claude desktop app on a paid Claude plan, using the newest Sonnet model, and Google Drive for desktop.
 - Nothing to install for Python: Claude's own workspace already has Python 3 and runs the change tool
   there (setup checks it).
 - A DataForSEO account (required).
@@ -158,4 +166,4 @@ resold or repackaged as a competing product. Keep this notice in every copy:
 
 Required Notice: Ranktiva SEO Playbook by Izzy Seri. Copyright Release Media Inc. (https://ranktiva.com)
 
-*README.md — Ranktiva SEO Playbook — Base v1.0*
+*README.md — Ranktiva SEO Playbook — Base v1.1.0*
